@@ -1,0 +1,3 @@
+## 2024-06-08 - Icon-Only Button Accessibility
+**Learning:** Found multiple instances of icon-only buttons (Camera Toggle, Retake) lacking accessible names. The `title` attribute alone is insufficient for screen readers; explicit `aria-label` attributes are required for true accessibility. Additionally, relying solely on default focus styles can make keyboard navigation unclear; applying explicit `focus-visible` ring styles improves the experience significantly.
+**Action:** Always pair icon-only interactive elements with `aria-label` attributes and ensure `focus-visible` classes are applied for clear keyboard focus indicators.

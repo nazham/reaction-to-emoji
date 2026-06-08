@@ -261,7 +261,9 @@ export default function ChallengePage() {
             <div className="absolute bottom-8 right-8 z-20">
                 <button
                  onClick={toggleCamera}
-                 className="p-4 rounded-full bg-black/40 border border-white/20 text-white backdrop-blur-md hover:bg-black/60 transition-colors"
+                 className="p-4 rounded-full bg-black/40 border border-white/20 text-white backdrop-blur-md hover:bg-black/60 transition-colors focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-blue-500 focus-visible:outline-none focus-visible:ring-offset-black"
+                 aria-label={isCameraOn ? "Turn Camera Off" : "Turn Camera On"}
+                 title={isCameraOn ? "Turn Camera Off" : "Turn Camera On"}
                 >
                  {isCameraOn ? <VideoOff size={24} /> : <Video size={24} />}
                 </button>
@@ -271,7 +273,7 @@ export default function ChallengePage() {
 
         {gameState === 'game_over' && (
           <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/85 z-30 p-6 backdrop-blur-md animate-in fade-in duration-500">
-            <h2 className="text-4xl sm:text-5xl font-black text-white mb-2 uppercase tracking-tight text-center">Time's Up!</h2>
+            <h2 className="text-4xl sm:text-5xl font-black text-white mb-2 uppercase tracking-tight text-center">Time&apos;s Up!</h2>
 
             <div className="bg-white/10 p-8 rounded-3xl border border-white/20 backdrop-blur-lg flex flex-col items-center my-8 w-full max-w-sm">
               <span className="text-slate-300 font-medium uppercase tracking-widest mb-2">Final Score</span>
