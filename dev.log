@@ -1,18 +1,326 @@
 
-> my-project@0.1.0 dev
+> my-project@0.1.0 dev /app
 > next dev
 
-⚠ Port 3000 is in use by an unknown process, using available port 3001 instead.
 ▲ Next.js 16.2.6 (Turbopack)
-- Local:         http://localhost:3001
-- Network:       http://192.168.0.2:3001
-✓ Ready in 614ms
-⨯ Another next dev server is already running.
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 575ms
 
-- Local:        http://localhost:3000
-- PID:          140419
-- Dir:          /app
-- Log:          .next/dev/logs/next-development.log
-
-Run kill 140419 to stop it.
-[?25h
+○ Compiling /challenge ...
+ GET /challenge 200 in 9.3s (next.js: 8.6s, application-code: 654ms)
+[browser] Webcam error: NotFoundError: Requested device not found (hooks/useWebcam.ts:26:15)
+[browser] wasm streaming compile failed: TypeError: Failed to execute 'compile' on 'WebAssembly': HTTP status code is not ok
+[browser] Initialization of backend webgl failed (<anonymous>)
+[browser] falling back to ArrayBuffer instantiation
+[browser] Error: WebGL is not supported on this device
+    at new FA (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:41932:328)
+    at Object.factory (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:42484:35)
+    at Cx.initializeBackend (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4658:23)
+    at Cx.initializeBackendsAndReturnBest (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4687:63)
+    at get backend (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4610:50)
+    at Cx.makeTensor (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4836:43)
+    at Ss (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5198:70)
+    at bn (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5202:12)
+    at uN (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5444:12)
+    at lN (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5366:21)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11455:82
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11454:18
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11452:18
+    at async sg.loadFromUri (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:56894:17)
+    at async Promise.all (index 2)
+    at async useEmotionDetection.useEffect.loadModels (http://localhost:3000/_next/static/chunks/_0cfhxy4._.js:436:25) (<anonymous>)
+[browser] [v0] Model loading error: Error: The highest priority backend 'wasm' has not yet been initialized. Make sure to await tf.ready() or await tf.setBackend() before calling other methods
+    at Array.forEach (<anonymous>)
+    at Array.forEach (<anonymous>)
+    at async useEmotionDetection.useEffect.loadModels (hooks/useEmotionDetection.ts:29:9)
+  27 |         faceapiRef.current = faceapi;
+  28 |
+> 29 |         await Promise.all([
+     |         ^
+  30 |           faceapi.nets.tinyFaceDetector.loadFromUri('/models'),
+  31 |           faceapi.nets.faceLandmark68Net.loadFromUri('/models'),
+  32 |           faceapi.nets.faceExpressionNet.loadFromUri('/models'), (hooks/useEmotionDetection.ts:41:19)
+[browser] Aborted(both async and sync fetching of the wasm failed)
+[browser] failed to asynchronously prepare wasm: RuntimeError: Aborted(both async and sync fetching of the wasm failed). Build with -sASSERTIONS for more info.
+[browser] Aborted(RuntimeError: Aborted(both async and sync fetching of the wasm failed). Build with -sASSERTIONS for more info.)
+[browser] Initialization of backend wasm failed
+[browser] Make sure the server can serve the `.wasm` file relative to the bundled js file. For more details see https://github.com/tensorflow/tfjs/blob/master/tfjs-backend-wasm/README.md#using-bundlers
+ GET /challenge 200 in 86ms (next.js: 6ms, application-code: 80ms)
+[browser] Webcam error: NotFoundError: Requested device not found (hooks/useWebcam.ts:26:15)
+[browser] wasm streaming compile failed: TypeError: Failed to execute 'compile' on 'WebAssembly': HTTP status code is not ok
+[browser] falling back to ArrayBuffer instantiation
+[browser] Aborted(both async and sync fetching of the wasm failed)
+[browser] failed to asynchronously prepare wasm: RuntimeError: Aborted(both async and sync fetching of the wasm failed). Build with -sASSERTIONS for more info.
+[browser] Aborted(RuntimeError: Aborted(both async and sync fetching of the wasm failed). Build with -sASSERTIONS for more info.)
+[browser] Initialization of backend wasm failed
+[browser] Make sure the server can serve the `.wasm` file relative to the bundled js file. For more details see https://github.com/tensorflow/tfjs/blob/master/tfjs-backend-wasm/README.md#using-bundlers
+[browser] Initialization of backend webgl failed (<anonymous>)
+[browser] Error: WebGL is not supported on this device
+    at new FA (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:41932:328)
+    at Object.factory (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:42484:35)
+    at Cx.initializeBackend (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4658:23)
+    at Cx.initializeBackendsAndReturnBest (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4687:63)
+    at get backend (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4610:50)
+    at Cx.makeTensor (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4836:43)
+    at Ss (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5198:70)
+    at bn (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5202:12)
+    at uN (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5444:12)
+    at lN (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5366:21)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11455:82
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11454:18
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11452:18
+    at async zp.loadFromUri (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:56894:17)
+    at async Promise.all (index 0)
+    at async useEmotionDetection.useEffect.loadModels (http://localhost:3000/_next/static/chunks/_0cfhxy4._.js:436:25) (<anonymous>)
+[browser] [v0] Model loading error: Error: The highest priority backend 'wasm' has not yet been initialized. Make sure to await tf.ready() or await tf.setBackend() before calling other methods
+    at Array.forEach (<anonymous>)
+    at Array.forEach (<anonymous>)
+    at async useEmotionDetection.useEffect.loadModels (hooks/useEmotionDetection.ts:29:9)
+  27 |         faceapiRef.current = faceapi;
+  28 |
+> 29 |         await Promise.all([
+     |         ^
+  30 |           faceapi.nets.tinyFaceDetector.loadFromUri('/models'),
+  31 |           faceapi.nets.faceLandmark68Net.loadFromUri('/models'),
+  32 |           faceapi.nets.faceExpressionNet.loadFromUri('/models'), (hooks/useEmotionDetection.ts:41:19)
+ GET /challenge 200 in 85ms (next.js: 4ms, application-code: 81ms)
+[browser] Webcam error: NotFoundError: Requested device not found (hooks/useWebcam.ts:26:15)
+[browser] Initialization of backend webgl failed (<anonymous>)
+[browser] Error: WebGL is not supported on this device
+    at new FA (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:41932:328)
+    at Object.factory (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:42484:35)
+    at Cx.initializeBackend (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4658:23)
+    at Cx.initializeBackendsAndReturnBest (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4687:63)
+    at get backend (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4610:50)
+    at Cx.makeTensor (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4836:43)
+    at Ss (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5198:70)
+    at bn (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5202:12)
+    at uN (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5444:12)
+    at lN (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5366:21)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11455:82
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11454:18
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11452:18
+    at async zp.loadFromUri (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:56894:17)
+    at async Promise.all (index 0)
+    at async useEmotionDetection.useEffect.loadModels (http://localhost:3000/_next/static/chunks/_0cfhxy4._.js:436:25) (<anonymous>)
+[browser] [v0] Model loading error: Error: The highest priority backend 'wasm' has not yet been initialized. Make sure to await tf.ready() or await tf.setBackend() before calling other methods
+    at Array.forEach (<anonymous>)
+    at Array.forEach (<anonymous>)
+    at async useEmotionDetection.useEffect.loadModels (hooks/useEmotionDetection.ts:29:9)
+  27 |         faceapiRef.current = faceapi;
+  28 |
+> 29 |         await Promise.all([
+     |         ^
+  30 |           faceapi.nets.tinyFaceDetector.loadFromUri('/models'),
+  31 |           faceapi.nets.faceLandmark68Net.loadFromUri('/models'),
+  32 |           faceapi.nets.faceExpressionNet.loadFromUri('/models'), (hooks/useEmotionDetection.ts:41:19)
+[browser] wasm streaming compile failed: TypeError: Failed to execute 'compile' on 'WebAssembly': HTTP status code is not ok
+[browser] falling back to ArrayBuffer instantiation
+[browser] Aborted(both async and sync fetching of the wasm failed)
+[browser] failed to asynchronously prepare wasm: RuntimeError: Aborted(both async and sync fetching of the wasm failed). Build with -sASSERTIONS for more info.
+[browser] Aborted(RuntimeError: Aborted(both async and sync fetching of the wasm failed). Build with -sASSERTIONS for more info.)
+[browser] Initialization of backend wasm failed
+[browser] Make sure the server can serve the `.wasm` file relative to the bundled js file. For more details see https://github.com/tensorflow/tfjs/blob/master/tfjs-backend-wasm/README.md#using-bundlers
+ GET / 200 in 841ms (next.js: 698ms, application-code: 142ms)
+[browser] Webcam error: NotFoundError: Requested device not found (hooks/useWebcam.ts:26:15)
+[browser] Initialization of backend webgl failed (<anonymous>)
+[browser] Error: WebGL is not supported on this device
+    at new FA (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:41932:328)
+    at Object.factory (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:42484:35)
+    at Cx.initializeBackend (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4658:23)
+    at Cx.initializeBackendsAndReturnBest (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4687:63)
+    at get backend (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4610:50)
+    at Cx.makeTensor (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4836:43)
+    at Ss (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5198:70)
+    at bn (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5202:12)
+    at uN (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5444:12)
+    at lN (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5366:21)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11455:82
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11454:18
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11452:18
+    at async zp.loadFromUri (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:56894:17)
+    at async Promise.all (index 0)
+    at async useEmotionDetection.useEffect.loadModels (http://localhost:3000/_next/static/chunks/_0qhcrtf._.js:27:25) (<anonymous>)
+[browser] [v0] Model loading error: Error: The highest priority backend 'wasm' has not yet been initialized. Make sure to await tf.ready() or await tf.setBackend() before calling other methods
+    at Array.forEach (<anonymous>)
+    at Array.forEach (<anonymous>)
+    at async useEmotionDetection.useEffect.loadModels (hooks/useEmotionDetection.ts:29:9)
+  27 |         faceapiRef.current = faceapi;
+  28 |
+> 29 |         await Promise.all([
+     |         ^
+  30 |           faceapi.nets.tinyFaceDetector.loadFromUri('/models'),
+  31 |           faceapi.nets.faceLandmark68Net.loadFromUri('/models'),
+  32 |           faceapi.nets.faceExpressionNet.loadFromUri('/models'), (hooks/useEmotionDetection.ts:41:19)
+[browser] wasm streaming compile failed: TypeError: Failed to execute 'compile' on 'WebAssembly': HTTP status code is not ok
+[browser] falling back to ArrayBuffer instantiation
+[browser] Aborted(both async and sync fetching of the wasm failed)
+[browser] failed to asynchronously prepare wasm: RuntimeError: Aborted(both async and sync fetching of the wasm failed). Build with -sASSERTIONS for more info.
+[browser] Aborted(RuntimeError: Aborted(both async and sync fetching of the wasm failed). Build with -sASSERTIONS for more info.)
+[browser] Initialization of backend wasm failed
+[browser] Make sure the server can serve the `.wasm` file relative to the bundled js file. For more details see https://github.com/tensorflow/tfjs/blob/master/tfjs-backend-wasm/README.md#using-bundlers
+ GET /challenge 200 in 78ms (next.js: 4ms, application-code: 74ms)
+[browser] Initialization of backend webgl failed (<anonymous>)
+[browser] Error: WebGL is not supported on this device
+    at new FA (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:41932:328)
+    at Object.factory (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:42484:35)
+    at Cx.initializeBackend (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4658:23)
+    at Cx.initializeBackendsAndReturnBest (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4687:63)
+    at get backend (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4610:50)
+    at Cx.makeTensor (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4836:43)
+    at Ss (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5198:70)
+    at bn (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5202:12)
+    at uN (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5444:12)
+    at lN (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5366:21)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11455:82
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11454:18
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11452:18
+    at async zp.loadFromUri (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:56894:17)
+    at async Promise.all (index 0)
+    at async useEmotionDetection.useEffect.loadModels (http://localhost:3000/_next/static/chunks/_0cfhxy4._.js:436:25) (<anonymous>)
+[browser] [v0] Model loading error: Error: The highest priority backend 'wasm' has not yet been initialized. Make sure to await tf.ready() or await tf.setBackend() before calling other methods
+    at Array.forEach (<anonymous>)
+    at Array.forEach (<anonymous>)
+    at async useEmotionDetection.useEffect.loadModels (hooks/useEmotionDetection.ts:29:9)
+  27 |         faceapiRef.current = faceapi;
+  28 |
+> 29 |         await Promise.all([
+     |         ^
+  30 |           faceapi.nets.tinyFaceDetector.loadFromUri('/models'),
+  31 |           faceapi.nets.faceLandmark68Net.loadFromUri('/models'),
+  32 |           faceapi.nets.faceExpressionNet.loadFromUri('/models'), (hooks/useEmotionDetection.ts:41:19)
+[browser] wasm streaming compile failed: TypeError: Failed to execute 'compile' on 'WebAssembly': HTTP status code is not ok
+[browser] falling back to ArrayBuffer instantiation
+[browser] Aborted(both async and sync fetching of the wasm failed)
+[browser] failed to asynchronously prepare wasm: RuntimeError: Aborted(both async and sync fetching of the wasm failed). Build with -sASSERTIONS for more info.
+[browser] Aborted(RuntimeError: Aborted(both async and sync fetching of the wasm failed). Build with -sASSERTIONS for more info.)
+[browser] Initialization of backend wasm failed
+[browser] Make sure the server can serve the `.wasm` file relative to the bundled js file. For more details see https://github.com/tensorflow/tfjs/blob/master/tfjs-backend-wasm/README.md#using-bundlers
+ GET / 200 in 64ms (next.js: 3ms, application-code: 61ms)
+[browser] Initialization of backend webgl failed (<anonymous>)
+[browser] Error: WebGL is not supported on this device
+    at new FA (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:41932:328)
+    at Object.factory (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:42484:35)
+    at Cx.initializeBackend (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4658:23)
+    at Cx.initializeBackendsAndReturnBest (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4687:63)
+    at get backend (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4610:50)
+    at Cx.makeTensor (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4836:43)
+    at Ss (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5198:70)
+    at bn (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5202:12)
+    at uN (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5444:12)
+    at lN (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5366:21)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11455:82
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11454:18
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11452:18
+    at async zp.loadFromUri (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:56894:17)
+    at async Promise.all (index 0)
+    at async useEmotionDetection.useEffect.loadModels (http://localhost:3000/_next/static/chunks/_0qhcrtf._.js:27:25) (<anonymous>)
+[browser] [v0] Model loading error: Error: The highest priority backend 'wasm' has not yet been initialized. Make sure to await tf.ready() or await tf.setBackend() before calling other methods
+    at Array.forEach (<anonymous>)
+    at Array.forEach (<anonymous>)
+    at async useEmotionDetection.useEffect.loadModels (hooks/useEmotionDetection.ts:29:9)
+  27 |         faceapiRef.current = faceapi;
+  28 |
+> 29 |         await Promise.all([
+     |         ^
+  30 |           faceapi.nets.tinyFaceDetector.loadFromUri('/models'),
+  31 |           faceapi.nets.faceLandmark68Net.loadFromUri('/models'),
+  32 |           faceapi.nets.faceExpressionNet.loadFromUri('/models'), (hooks/useEmotionDetection.ts:41:19)
+[browser] wasm streaming compile failed: TypeError: Failed to execute 'compile' on 'WebAssembly': HTTP status code is not ok
+[browser] falling back to ArrayBuffer instantiation
+[browser] Aborted(both async and sync fetching of the wasm failed)
+[browser] failed to asynchronously prepare wasm: RuntimeError: Aborted(both async and sync fetching of the wasm failed). Build with -sASSERTIONS for more info.
+[browser] Aborted(RuntimeError: Aborted(both async and sync fetching of the wasm failed). Build with -sASSERTIONS for more info.)
+[browser] Initialization of backend wasm failed
+[browser] Make sure the server can serve the `.wasm` file relative to the bundled js file. For more details see https://github.com/tensorflow/tfjs/blob/master/tfjs-backend-wasm/README.md#using-bundlers
+ GET /challenge 200 in 124ms (next.js: 4ms, application-code: 119ms)
+[browser] wasm streaming compile failed: TypeError: Failed to execute 'compile' on 'WebAssembly': HTTP status code is not ok
+[browser] falling back to ArrayBuffer instantiation
+[browser] Aborted(both async and sync fetching of the wasm failed)
+[browser] failed to asynchronously prepare wasm: RuntimeError: Aborted(both async and sync fetching of the wasm failed). Build with -sASSERTIONS for more info.
+[browser] Aborted(RuntimeError: Aborted(both async and sync fetching of the wasm failed). Build with -sASSERTIONS for more info.)
+[browser] Initialization of backend wasm failed
+[browser] Make sure the server can serve the `.wasm` file relative to the bundled js file. For more details see https://github.com/tensorflow/tfjs/blob/master/tfjs-backend-wasm/README.md#using-bundlers
+[browser] Initialization of backend webgl failed (<anonymous>)
+[browser] Error: WebGL is not supported on this device
+    at new FA (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:41932:328)
+    at Object.factory (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:42484:35)
+    at Cx.initializeBackend (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4658:23)
+    at Cx.initializeBackendsAndReturnBest (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4687:63)
+    at get backend (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4610:50)
+    at Cx.makeTensor (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4836:43)
+    at Ss (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5198:70)
+    at bn (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5202:12)
+    at uN (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5444:12)
+    at lN (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5366:21)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11455:82
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11454:18
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11452:18
+    at async Dp.loadFromUri (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:56894:17)
+    at async Promise.all (index 1)
+    at async useEmotionDetection.useEffect.loadModels (http://localhost:3000/_next/static/chunks/_0cfhxy4._.js:436:25) (<anonymous>)
+[browser] [v0] Model loading error: Error: The highest priority backend 'wasm' has not yet been initialized. Make sure to await tf.ready() or await tf.setBackend() before calling other methods
+    at Array.forEach (<anonymous>)
+    at Array.forEach (<anonymous>)
+    at async useEmotionDetection.useEffect.loadModels (hooks/useEmotionDetection.ts:29:9)
+  27 |         faceapiRef.current = faceapi;
+  28 |
+> 29 |         await Promise.all([
+     |         ^
+  30 |           faceapi.nets.tinyFaceDetector.loadFromUri('/models'),
+  31 |           faceapi.nets.faceLandmark68Net.loadFromUri('/models'),
+  32 |           faceapi.nets.faceExpressionNet.loadFromUri('/models'), (hooks/useEmotionDetection.ts:41:19)
+ GET / 200 in 89ms (next.js: 5ms, application-code: 84ms)
+[browser] Initialization of backend webgl failed (<anonymous>)
+[browser] Error: WebGL is not supported on this device
+    at new FA (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:41932:328)
+    at Object.factory (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:42484:35)
+    at Cx.initializeBackend (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4658:23)
+    at Cx.initializeBackendsAndReturnBest (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4687:63)
+    at get backend (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4610:50)
+    at Cx.makeTensor (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:4836:43)
+    at Ss (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5198:70)
+    at bn (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5202:12)
+    at uN (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5444:12)
+    at lN (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:5366:21)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11455:82
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11454:18
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:11452:18
+    at async zp.loadFromUri (http://localhost:3000/_next/static/chunks/0t1~_%40vladmandic_face-api_dist_face-api_esm_0p3mmo9.js:56894:17)
+    at async Promise.all (index 0)
+    at async useEmotionDetection.useEffect.loadModels (http://localhost:3000/_next/static/chunks/_0qhcrtf._.js:27:25) (<anonymous>)
+[browser] [v0] Model loading error: Error: The highest priority backend 'wasm' has not yet been initialized. Make sure to await tf.ready() or await tf.setBackend() before calling other methods
+    at Array.forEach (<anonymous>)
+    at Array.forEach (<anonymous>)
+    at async useEmotionDetection.useEffect.loadModels (hooks/useEmotionDetection.ts:29:9)
+  27 |         faceapiRef.current = faceapi;
+  28 |
+> 29 |         await Promise.all([
+     |         ^
+  30 |           faceapi.nets.tinyFaceDetector.loadFromUri('/models'),
+  31 |           faceapi.nets.faceLandmark68Net.loadFromUri('/models'),
+  32 |           faceapi.nets.faceExpressionNet.loadFromUri('/models'), (hooks/useEmotionDetection.ts:41:19)
+[browser] wasm streaming compile failed: TypeError: Failed to execute 'compile' on 'WebAssembly': HTTP status code is not ok
+[browser] falling back to ArrayBuffer instantiation
+[browser] Aborted(both async and sync fetching of the wasm failed)
+[browser] failed to asynchronously prepare wasm: RuntimeError: Aborted(both async and sync fetching of the wasm failed). Build with -sASSERTIONS for more info.
+[browser] Aborted(RuntimeError: Aborted(both async and sync fetching of the wasm failed). Build with -sASSERTIONS for more info.)
+[browser] Initialization of backend wasm failed
+[browser] Make sure the server can serve the `.wasm` file relative to the bundled js file. For more details see https://github.com/tensorflow/tfjs/blob/master/tfjs-backend-wasm/README.md#using-bundlers
