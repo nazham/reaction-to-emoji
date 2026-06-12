@@ -3,7 +3,7 @@
 import { useRef, useState, useEffect, useCallback } from 'react';
 import { useEmotionDetection } from '@/hooks/useEmotionDetection';
 import { determineAdvancedEmoji, ExtendedEmojiType } from '@/lib/emotionEmoji';
-import { Camera, RefreshCw, Video, VideoOff } from 'lucide-react';
+import { Camera, RefreshCw, Video, VideoOff, Loader2 } from 'lucide-react';
 import { useWebcam } from '@/hooks/useWebcam';
 
 export function EmotionDetector() {
@@ -109,10 +109,11 @@ export function EmotionDetector() {
             <h2 className="text-lg font-semibold text-slate-800">Live Camera</h2>
             <button
               onClick={toggleCamera}
+              aria-label={isCameraOn ? "Turn Camera Off" : "Turn Camera On"}
               className={`p-2 rounded-full transition-colors flex items-center justify-center ${isCameraOn ? 'bg-slate-200 text-slate-700 hover:bg-slate-300' : 'bg-red-100 text-red-600 hover:bg-red-200'}`}
               title={isCameraOn ? "Turn Camera Off" : "Turn Camera On"}
             >
-              {isCameraOn ? <Video size={20} /> : <VideoOff size={20} />}
+              {isCameraOn ? <Video aria-hidden="true" size={20} /> : <VideoOff aria-hidden="true" size={20} />}
             </button>
           </div>
           <div className="relative w-full aspect-video bg-black rounded-lg shadow-lg overflow-hidden flex items-center justify-center">
@@ -148,7 +149,7 @@ export function EmotionDetector() {
               disabled={!isVideoPlaying || isModelsLoading || isProcessing || !isCameraOn}
               className="flex items-center gap-2 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white px-6 py-3 rounded-full font-medium transition-all shadow-md disabled:opacity-50 disabled:cursor-not-allowed"
             >
-              <Camera size={20} />
+              {isProcessing ? <Loader2 className="animate-spin" aria-hidden="true" size={20} /> : <Camera aria-hidden="true" size={20} />}
               {isProcessing ? 'Analyzing...' : 'Take Snapshot'}
             </button>
           </div>
@@ -196,10 +197,11 @@ export function EmotionDetector() {
                      </div>
                      <button
                        onClick={handleRetake}
+                       aria-label="Retake"
                        className="p-2 text-slate-500 hover:text-slate-800 hover:bg-slate-200 rounded-full transition-colors"
                        title="Retake"
                      >
-                       <RefreshCw size={18} />
+                       <RefreshCw aria-hidden="true" size={18} />
                      </button>
                    </div>
                    <div>
