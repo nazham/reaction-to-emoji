@@ -150,7 +150,7 @@ export default function ChallengePage() {
       {gameState !== 'playing' && (
         <div className="absolute top-4 left-4 z-50">
           <Link href="/" className="text-white hover:text-slate-300 flex items-center gap-2 bg-white/10 px-4 py-2 rounded-full backdrop-blur-sm transition-colors">
-            <Home size={20} />
+            <Home size={20} aria-hidden="true" />
             <span className="font-medium hidden sm:inline">Back to Booth</span>
           </Link>
         </div>
@@ -173,7 +173,7 @@ export default function ChallengePage() {
            />
         ) : (
            <div className="absolute inset-0 flex flex-col items-center justify-center bg-slate-800 text-slate-400">
-             <VideoOff size={64} className="mb-4 opacity-50" />
+             <VideoOff size={64} className="mb-4 opacity-50" aria-hidden="true" />
              <p className="font-medium text-lg">Camera is Off</p>
            </div>
         )}
@@ -212,14 +212,14 @@ export default function ChallengePage() {
               disabled={!isCameraOn}
               className="w-full max-w-xs bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 text-white font-bold py-4 rounded-full text-xl shadow-[0_0_40px_rgba(59,130,246,0.5)] transition-all transform hover:scale-105 flex items-center justify-center gap-3 disabled:opacity-50 disabled:cursor-not-allowed"
             >
-              <Play fill="currentColor" />
+              <Play fill="currentColor" aria-hidden="true" />
               START GAME
             </button>
             <button
                onClick={toggleCamera}
                className="mt-6 text-slate-400 hover:text-white flex items-center gap-2 transition-colors"
             >
-               {isCameraOn ? <VideoOff size={18} /> : <Video size={18} />}
+               {isCameraOn ? <VideoOff size={18} aria-hidden="true" /> : <Video size={18} aria-hidden="true" />}
                {isCameraOn ? "Turn Camera Off" : "Turn Camera On"}
             </button>
           </div>
@@ -262,8 +262,10 @@ export default function ChallengePage() {
                 <button
                  onClick={toggleCamera}
                  className="p-4 rounded-full bg-black/40 border border-white/20 text-white backdrop-blur-md hover:bg-black/60 transition-colors"
+                 title={isCameraOn ? "Turn Camera Off" : "Turn Camera On"}
+                 aria-label={isCameraOn ? "Turn Camera Off" : "Turn Camera On"}
                 >
-                 {isCameraOn ? <VideoOff size={24} /> : <Video size={24} />}
+                 {isCameraOn ? <VideoOff size={24} aria-hidden="true" /> : <Video size={24} aria-hidden="true" />}
                 </button>
             </div>
           </>
@@ -285,7 +287,7 @@ export default function ChallengePage() {
                 onClick={handleDownloadScore}
                 className="flex-1 bg-white hover:bg-slate-200 text-slate-900 font-bold py-4 px-6 rounded-2xl transition-colors flex items-center justify-center gap-2"
               >
-                <Download size={20} />
+                <Download size={20} aria-hidden="true" />
                 Download Score
               </button>
 
@@ -293,7 +295,7 @@ export default function ChallengePage() {
                 onClick={resetGame}
                 className="flex-1 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-bold py-4 px-6 rounded-2xl transition-colors flex items-center justify-center gap-2"
               >
-                <RotateCcw size={20} />
+                <RotateCcw size={20} aria-hidden="true" />
                 Play Again
               </button>
             </div>
