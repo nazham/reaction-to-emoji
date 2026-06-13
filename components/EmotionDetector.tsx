@@ -111,14 +111,15 @@ export function EmotionDetector() {
               onClick={toggleCamera}
               className={`p-2 rounded-full transition-colors flex items-center justify-center ${isCameraOn ? 'bg-slate-200 text-slate-700 hover:bg-slate-300' : 'bg-red-100 text-red-600 hover:bg-red-200'}`}
               title={isCameraOn ? "Turn Camera Off" : "Turn Camera On"}
+              aria-label={isCameraOn ? "Turn Camera Off" : "Turn Camera On"}
             >
-              {isCameraOn ? <Video size={20} /> : <VideoOff size={20} />}
+              {isCameraOn ? <Video size={20} aria-hidden="true" /> : <VideoOff size={20} aria-hidden="true" />}
             </button>
           </div>
           <div className="relative w-full aspect-video bg-black rounded-lg shadow-lg overflow-hidden flex items-center justify-center">
             {!isCameraOn ? (
               <div className="flex flex-col items-center justify-center text-slate-400">
-                <VideoOff size={48} className="mb-2 opacity-50" />
+                <VideoOff size={48} className="mb-2 opacity-50" aria-hidden="true" />
                 <p className="font-medium">Camera is Off</p>
               </div>
             ) : (
@@ -148,7 +149,7 @@ export function EmotionDetector() {
               disabled={!isVideoPlaying || isModelsLoading || isProcessing || !isCameraOn}
               className="flex items-center gap-2 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white px-6 py-3 rounded-full font-medium transition-all shadow-md disabled:opacity-50 disabled:cursor-not-allowed"
             >
-              <Camera size={20} />
+              <Camera size={20} aria-hidden="true" />
               {isProcessing ? 'Analyzing...' : 'Take Snapshot'}
             </button>
           </div>
@@ -176,7 +177,7 @@ export function EmotionDetector() {
               </>
             ) : (
               <div className="text-slate-400 flex flex-col items-center gap-2">
-                <Camera size={32} />
+                <Camera size={32} aria-hidden="true" />
                 <p className="text-sm font-medium">Capture a photo to see emoji</p>
               </div>
             )}
@@ -198,8 +199,9 @@ export function EmotionDetector() {
                        onClick={handleRetake}
                        className="p-2 text-slate-500 hover:text-slate-800 hover:bg-slate-200 rounded-full transition-colors"
                        title="Retake"
+                       aria-label="Retake snapshot"
                      >
-                       <RefreshCw size={18} />
+                       <RefreshCw size={18} aria-hidden="true" />
                      </button>
                    </div>
                    <div>
