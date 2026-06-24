@@ -1,0 +1,4 @@
+## 2024-05-24 - Screen Reader Unfriendly Links with Responsive Hidden Text
+
+**Learning:** When using responsive utility classes to hide link text on smaller screens (e.g., `hidden sm:inline`), the element entirely loses its accessible name for mobile screen reader users. Additionally, icon-only buttons without `aria-label` and `focus-visible` styles present navigation and clarity issues for screen reader and keyboard users.
+**Action:** Always provide an explicit `aria-label` to elements whose textual content is conditionally rendered or hidden at specific breakpoints. Add `aria-hidden="true"` to inner SVG icons to avoid redundant or confusing announcements. Ensure `focus-visible` classes are included for keyboard accessibility.
