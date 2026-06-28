@@ -1,0 +1,3 @@
+## 2024-06-28 - Missing accessible names on icon-only buttons
+**Learning:** Several icon-only buttons throughout the app (`components/EmotionDetector.tsx` and `app/challenge/page.tsx`) lacked accessible names (`aria-label`) and visible keyboard focus styles (`focus-visible`). Additionally, the SVGs within these buttons were being announced by screen readers alongside the button.
+**Action:** Always ensure that icon-only buttons include descriptive `aria-label`s, robust `focus-visible` ring styling for keyboard navigation, and `aria-hidden="true"` applied to internal SVG icons to prevent redundant screen reader announcements.
