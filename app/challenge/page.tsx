@@ -34,7 +34,7 @@ export default function ChallengePage() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const lastCheckRef = useRef<number>(0);
   const [isSuccessFlash, setIsSuccessFlash] = useState(false);
-  const animationFrameRef = useRef<number>();
+  const animationFrameRef = useRef<number | undefined>(undefined);
 
   // Throttled detection loop
   const analyzeFrame = useCallback(async () => {
@@ -261,9 +261,10 @@ export default function ChallengePage() {
             <div className="absolute bottom-8 right-8 z-20">
                 <button
                  onClick={toggleCamera}
-                 className="p-4 rounded-full bg-black/40 border border-white/20 text-white backdrop-blur-md hover:bg-black/60 transition-colors"
+                 aria-label={isCameraOn ? "Turn Camera Off" : "Turn Camera On"}
+                 className="p-4 rounded-full bg-black/40 border border-white/20 text-white backdrop-blur-md hover:bg-black/60 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
                 >
-                 {isCameraOn ? <VideoOff size={24} /> : <Video size={24} />}
+                 {isCameraOn ? <VideoOff size={24} aria-hidden="true" /> : <Video size={24} aria-hidden="true" />}
                 </button>
             </div>
           </>
