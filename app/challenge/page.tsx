@@ -34,7 +34,7 @@ export default function ChallengePage() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const lastCheckRef = useRef<number>(0);
   const [isSuccessFlash, setIsSuccessFlash] = useState(false);
-  const animationFrameRef = useRef<number>();
+  const animationFrameRef = useRef<number>(0);
 
   // Throttled detection loop
   const analyzeFrame = useCallback(async () => {
@@ -210,16 +210,16 @@ export default function ChallengePage() {
             <button
               onClick={startGame}
               disabled={!isCameraOn}
-              className="w-full max-w-xs bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 text-white font-bold py-4 rounded-full text-xl shadow-[0_0_40px_rgba(59,130,246,0.5)] transition-all transform hover:scale-105 flex items-center justify-center gap-3 disabled:opacity-50 disabled:cursor-not-allowed"
+              className="w-full max-w-xs bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 text-white font-bold py-4 rounded-full text-xl shadow-[0_0_40px_rgba(59,130,246,0.5)] transition-all transform hover:scale-105 flex items-center justify-center gap-3 disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
             >
-              <Play fill="currentColor" />
+              <Play fill="currentColor" aria-hidden="true" />
               START GAME
             </button>
             <button
                onClick={toggleCamera}
-               className="mt-6 text-slate-400 hover:text-white flex items-center gap-2 transition-colors"
+               className="mt-6 text-slate-400 hover:text-white flex items-center gap-2 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
             >
-               {isCameraOn ? <VideoOff size={18} /> : <Video size={18} />}
+               {isCameraOn ? <VideoOff size={18} aria-hidden="true" /> : <Video size={18} aria-hidden="true" />}
                {isCameraOn ? "Turn Camera Off" : "Turn Camera On"}
             </button>
           </div>
@@ -261,9 +261,10 @@ export default function ChallengePage() {
             <div className="absolute bottom-8 right-8 z-20">
                 <button
                  onClick={toggleCamera}
-                 className="p-4 rounded-full bg-black/40 border border-white/20 text-white backdrop-blur-md hover:bg-black/60 transition-colors"
+                 className="p-4 rounded-full bg-black/40 border border-white/20 text-white backdrop-blur-md hover:bg-black/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+                 aria-label={isCameraOn ? "Turn Camera Off" : "Turn Camera On"}
                 >
-                 {isCameraOn ? <VideoOff size={24} /> : <Video size={24} />}
+                 {isCameraOn ? <VideoOff size={24} aria-hidden="true" /> : <Video size={24} aria-hidden="true" />}
                 </button>
             </div>
           </>
