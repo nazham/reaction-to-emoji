@@ -109,10 +109,11 @@ export function EmotionDetector() {
             <h2 className="text-lg font-semibold text-slate-800">Live Camera</h2>
             <button
               onClick={toggleCamera}
-              className={`p-2 rounded-full transition-colors flex items-center justify-center ${isCameraOn ? 'bg-slate-200 text-slate-700 hover:bg-slate-300' : 'bg-red-100 text-red-600 hover:bg-red-200'}`}
+              className={`p-2 rounded-full transition-colors flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-blue-500 ${isCameraOn ? 'bg-slate-200 text-slate-700 hover:bg-slate-300' : 'bg-red-100 text-red-600 hover:bg-red-200'}`}
               title={isCameraOn ? "Turn Camera Off" : "Turn Camera On"}
+              aria-label={isCameraOn ? "Turn Camera Off" : "Turn Camera On"}
             >
-              {isCameraOn ? <Video size={20} /> : <VideoOff size={20} />}
+              {isCameraOn ? <Video size={20} aria-hidden="true" /> : <VideoOff size={20} aria-hidden="true" />}
             </button>
           </div>
           <div className="relative w-full aspect-video bg-black rounded-lg shadow-lg overflow-hidden flex items-center justify-center">
@@ -146,9 +147,9 @@ export function EmotionDetector() {
             <button
               onClick={handleCapture}
               disabled={!isVideoPlaying || isModelsLoading || isProcessing || !isCameraOn}
-              className="flex items-center gap-2 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white px-6 py-3 rounded-full font-medium transition-all shadow-md disabled:opacity-50 disabled:cursor-not-allowed"
+              className="flex items-center gap-2 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white px-6 py-3 rounded-full font-medium transition-all shadow-md disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-blue-500"
             >
-              <Camera size={20} />
+              <Camera size={20} aria-hidden="true" />
               {isProcessing ? 'Analyzing...' : 'Take Snapshot'}
             </button>
           </div>
@@ -196,10 +197,11 @@ export function EmotionDetector() {
                      </div>
                      <button
                        onClick={handleRetake}
-                       className="p-2 text-slate-500 hover:text-slate-800 hover:bg-slate-200 rounded-full transition-colors"
+                       className="p-2 text-slate-500 hover:text-slate-800 hover:bg-slate-200 rounded-full transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-blue-500"
                        title="Retake"
+                       aria-label="Retake snapshot"
                      >
-                       <RefreshCw size={18} />
+                       <RefreshCw size={18} aria-hidden="true" />
                      </button>
                    </div>
                    <div>
@@ -223,7 +225,7 @@ export function EmotionDetector() {
                     {!isProcessing && (
                       <button
                         onClick={handleRetake}
-                        className="text-sm text-blue-600 hover:text-blue-800 font-medium px-3 py-1 bg-blue-50 hover:bg-blue-100 rounded-md transition-colors"
+                        className="text-sm text-blue-600 hover:text-blue-800 font-medium px-3 py-1 bg-blue-50 hover:bg-blue-100 rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-blue-500"
                       >
                         Try Again
                       </button>
