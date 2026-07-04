@@ -34,7 +34,7 @@ export default function ChallengePage() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const lastCheckRef = useRef<number>(0);
   const [isSuccessFlash, setIsSuccessFlash] = useState(false);
-  const animationFrameRef = useRef<number>();
+  const animationFrameRef = useRef<number>(undefined);
 
   // Throttled detection loop
   const analyzeFrame = useCallback(async () => {
