@@ -1,0 +1,3 @@
+## 2026-07-06 - Icon-Only Button Accessibility Pattern
+**Learning:** This application extensively uses icon-only buttons (like toggle camera or retake snapshot) that lacked proper `aria-label` attributes and keyboard focus indicators (`focus-visible`). The SVG icons inside were also missing `aria-hidden="true"`, which can cause redundant or confusing screen reader announcements alongside the button label.
+**Action:** When implementing or reviewing new interactive components, explicitly check for `aria-label` on buttons without text, apply `focus-visible` classes for keyboard navigability, and always set `aria-hidden="true"` on purely decorative icons inside interactive elements.
