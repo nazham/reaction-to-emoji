@@ -1,0 +1,3 @@
+## 2024-07-07 - [Added Accessible Icon-Only Buttons]
+**Learning:** In this application, custom UI components using lucide-react icons within unstyled or custom-styled `<button>` elements consistently lack basic accessibility features such as `aria-label` or `title` tags, missing keyboard focus styles (`focus-visible`), and missing `aria-hidden="true"` on the SVG elements.
+**Action:** When working on generic interactable components, always ensure icon-only buttons include an `aria-label`, have keyboard focus styles via `focus-visible`, and append `aria-hidden="true"` to inline SVGs to prevent redundant screen reader announcements.
