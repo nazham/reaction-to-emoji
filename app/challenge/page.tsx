@@ -261,9 +261,10 @@ export default function ChallengePage() {
             <div className="absolute bottom-8 right-8 z-20">
                 <button
                  onClick={toggleCamera}
-                 className="p-4 rounded-full bg-black/40 border border-white/20 text-white backdrop-blur-md hover:bg-black/60 transition-colors"
+                 className="p-4 rounded-full bg-black/40 border border-white/20 text-white backdrop-blur-md hover:bg-black/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2"
+                 aria-label={isCameraOn ? "Turn Camera Off" : "Turn Camera On"}
                 >
-                 {isCameraOn ? <VideoOff size={24} /> : <Video size={24} />}
+                 {isCameraOn ? <VideoOff size={24} aria-hidden="true" /> : <Video size={24} aria-hidden="true" />}
                 </button>
             </div>
           </>
